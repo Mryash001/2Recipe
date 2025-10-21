@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    background: #3fa6fb;
+    background: radial-gradient(circle,rgba(63, 166, 251, 1) 53%, rgba(252, 70, 107, 1) 100%);
+    overflow-x: none;
+}
+.navContainer{
+    width: 100vw;
+    /* background-color: rgb(92, 92, 194); */
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 121, 106, 1) 0%, rgba(0, 212, 255, 1) 100%);
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+nav{
+    width: 100%;
+    overflow-x: none;
+    padding-right: 2rem;
+}
+#navList{
+    width: 100%;
+    padding: 15px;
+    /* margin-left: 15px;
+    margin-right: 15px; */
+    list-style: none;
+    font-size: 2.8rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#navLogo{
+    font-size: 2.8rem;
+    color: beige;
+}
+a{
+    text-decoration: none;
+    color: azure;
+}
+#navItems{
+    display: flex;
+    gap: 40px;
+}
+.footerBox{
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 121, 106, 1) 0%, rgba(0, 212, 255, 1) 100%);
+    text-align: center;
+    min-height: 50px;
+}
+.footerBox p{
+    color: azure;
+    font-size: 2rem;
+
+}
+
+.contentBox{
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 3rem;
+    box-shadow: 0px 0px 30px black;
+}
+.item {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.leftBox, .rightBox {
+  width: 40%;
+}
+.rightBox{
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s linear 0s;
+    box-shadow: 1px 1px 10px black;
+    border-radius: 20px;
+}
+
+.rightBox img{
+    height: 300px;
+    border-radius: 20px;
+    transition: all 0.6s linear 0s;
+}
+.rightBox:hover{
+    transform: scale(1.1);
+}
+.leftBox{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.leftBox h2{
+    font-size: 2rem;
+}
+.IngredientsBox{
+    font-size: 1.2rem;
+}
+.RecipeBox{
+    font-size: 1.2rem;
+}
+.rightBox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    background-color: rgba(36, 34, 34, 0.713);
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    justify-content: center;
+    transition: all 0.3s linear 0s;
+}
+.rightBox:hover .overlay{
+    opacity: 1;
+}
+.rightBox .overlay span{
+    color: white;
+    font-size: 1.2rem;
+}
